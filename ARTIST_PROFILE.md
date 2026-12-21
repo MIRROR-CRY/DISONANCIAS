@@ -1,12 +1,14 @@
-# Perfil Artístico: VOID CHILD
+# Perfil Artístico: MIRROR CRY
 
 ## Identidad Artística
 
-**Nombre artístico**: VOID CHILD  
+**Nombre artístico**: MIRROR CRY  
 **Ubicación**: San Borja, Santiago de Chile (específico, no ambiguo)  
 **Disciplina**: Compositor, lyricist, producer (código + música)  
 **Edad aparente**: 26-30 años (ficción)  
 **Imagen visual**: Minimalista, industrial. Ropa en tonos grises/negros, detalles técnicos (mochilas de nylon, relojes vintage). Anteojos rectangulares ocasionales. Lenguaje corporal: observador, pensativo, casi indiferente a cámaras. No aspiracional; casi antisocial.
+
+**Nota sobre el nombre**: el nombre artístico original era VOID CHILD. Se cambió a MIRROR CRY porque VOID CHILD ya estaba ocupado en algunas plataformas (Spotify/Bandcamp/redes), lo que habría generado confusión de artista o bloqueado el registro del nombre.
 
 ---
 
@@ -22,11 +24,11 @@ La música no es un sermón sobre mentiras ajenas; es un espacio para nombrar la
 
 ## Backstory Ficticia
 
-VOID CHILD es un personaje inventado, pero con una historia coherente:
+MIRROR CRY es un personaje inventado, pero con una historia coherente:
 
 Creció en San Borja, Santiago, en un departamento pequeño. Tenía acceso a internet pero no a instrumentos físicos. Aprendió código por necesidad / curiosidad. Aprendió música porque la escuchaba en streaming (YouTube, Spotify), pero siempre filtrada a través de auriculares.
 
-Alrededor de 2024-2025, VOID CHILD se dio cuenta de algo: toda la escena de música estaba saturada. Artistas con IA fake (tipo Zuno), cantantes que fingían autenticidad acústica, producción de boilerplate en DAWs. Nada parecía honesto.
+Alrededor de 2024-2025, MIRROR CRY se dio cuenta de algo: toda la escena de música estaba saturada. Artistas con IA fake (tipo Zuno), cantantes que fingían autenticidad acústica, producción de boilerplate en DAWs. Nada parecía honesto.
 
 La pregunta fue simple: si no tengo instrumentos, pero tengo código, y la escena está llena de mentiras de todos modos, ¿por qué fingir?
 
@@ -60,7 +62,7 @@ De ahí salieron las canciones del álbum DISONANCIAS. No son "protesta". Son pr
 
 ## Descripción Pública
 
-VOID CHILD es un compositor que usa código como instrumento de composición, no como atajo de producción. Genera el 100% de sus backing tracks con Python personalizado (librosa, music21, NumPy). Canta con técnica deliberadamente declamatoria (parlato, no vibrato), como si estuviera pensando en voz alta.
+MIRROR CRY es un compositor que usa código como instrumento de composición, no como atajo de producción. Genera el 100% de sus backing tracks con Python personalizado (librosa, music21, NumPy). Canta con técnica deliberadamente declamatoria (parlato, no vibrato), como si estuviera pensando en voz alta.
 
 Su crítica social viene de un lugar técnico: mirando sistemas que fallan no como malo/bueno, sino como diseños rígidos que no se adaptan. Sus autocríticas personales vienen de la misma obsesión: cómo cada uno construye barreras donde podrían haber puentes.
 
@@ -111,7 +113,7 @@ Características que marcan el sonido general del álbum y que volverán en futu
 
 ---
 
-## Lo que NO es VOID CHILD
+## Lo que NO es MIRROR CRY
 
 - No es un "artista de IA que dejó que la máquina hiciera todo"
 - No es un ingeniero que cree que la música es solo matemática

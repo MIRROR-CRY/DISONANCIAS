@@ -8,114 +8,114 @@
     "lines": [
       {
         "text": "Singers taunting on pulpit mic",
-        "start": 6.5,
-        "end": 10.024,
+        "start": 6.467,
+        "end": 9.874,
         "words": [
           {
             "text": "Singers",
-            "start": 6.5,
-            "end": 7.284
+            "start": 6.467,
+            "end": 7.134
           },
           {
             "text": "taunting",
-            "start": 7.284,
-            "end": 8.068
+            "start": 7.085,
+            "end": 7.918
           },
           {
             "text": "on",
-            "start": 8.068,
-            "end": 8.46
+            "start": 7.613,
+            "end": 8.31
           },
           {
             "text": "pulpit",
-            "start": 8.46,
-            "end": 8.58
+            "start": 7.985,
+            "end": 8.43
           },
           {
             "text": "mic",
-            "start": 8.58,
-            "end": 10.024
+            "start": 8.637,
+            "end": 9.874
           }
         ]
       },
       {
         "text": "keep working the show",
-        "start": 10.104,
-        "end": 12.504,
+        "start": 9.306,
+        "end": 11.64,
         "words": [
           {
             "text": "keep",
-            "start": 10.104,
-            "end": 10.62
+            "start": 9.306,
+            "end": 10.47
           },
           {
             "text": "working",
-            "start": 10.62,
-            "end": 10.86
+            "start": 9.922,
+            "end": 10.71
           },
           {
             "text": "the",
-            "start": 10.86,
-            "end": 11.066
+            "start": 10.871,
+            "end": 11.381
           },
           {
             "text": "show",
-            "start": 11.066,
-            "end": 11.79
+            "start": 11.273,
+            "end": 11.64
           }
         ]
       },
       {
         "text": "While 2nd floor's assessors",
-        "start": 12.584,
-        "end": 16.167,
+        "start": 12.664,
+        "end": 15.39,
         "words": [
           {
             "text": "While",
-            "start": 12.584,
-            "end": 12.93
+            "start": 12.664,
+            "end": 12.78
           },
           {
             "text": "2nd",
-            "start": 12.93,
-            "end": 13.92
+            "start": 13.009,
+            "end": 13.77
           },
           {
             "text": "floor's",
-            "start": 13.92,
-            "end": 14.1
+            "start": 13.614,
+            "end": 13.95
           },
           {
             "text": "assessors",
-            "start": 14.1,
-            "end": 15.54
+            "start": 14.279,
+            "end": 15.39
           }
         ]
       },
       {
         "text": "continue the mega-reform",
-        "start": 16.247,
-        "end": 18.992,
+        "start": 15.979,
+        "end": 18.842,
         "words": [
           {
             "text": "continue",
-            "start": 16.247,
-            "end": 16.62
+            "start": 15.979,
+            "end": 16.47
           },
           {
             "text": "the",
-            "start": 16.62,
-            "end": 17.094
+            "start": 16.64,
+            "end": 16.944
           },
           {
             "text": "mega",
-            "start": 17.094,
-            "end": 18.043
+            "start": 17.037,
+            "end": 17.893
           },
           {
             "text": "reform",
-            "start": 18.043,
-            "end": 18.992
+            "start": 17.273,
+            "end": 18.842
           }
         ]
       }
@@ -126,134 +126,134 @@
     "lines": [
       {
         "text": "In the shadow of concrete giants",
-        "start": 19.0,
-        "end": 22.29,
+        "start": 19.348,
+        "end": 22.08,
         "words": [
           {
             "text": "In",
-            "start": 19.23,
-            "end": 19.38
+            "start": 19.348,
+            "end": 19.748
           },
           {
             "text": "the",
-            "start": 19.38,
-            "end": 19.5
+            "start": 19.562,
+            "end": 19.962
           },
           {
             "text": "shadow",
-            "start": 19.5,
-            "end": 20.22
+            "start": 19.962,
+            "end": 20.07
           },
           {
             "text": "of",
-            "start": 20.22,
-            "end": 20.34
+            "start": 20.38,
+            "end": 20.78
           },
           {
             "text": "concrete",
-            "start": 20.34,
-            "end": 21.12
+            "start": 20.742,
+            "end": 20.97
           },
           {
             "text": "giants",
-            "start": 21.12,
-            "end": 22.23
+            "start": 21.148,
+            "end": 22.08
           }
         ]
       },
       {
         "text": "where shock ink is warm",
-        "start": 22.37,
-        "end": 25.012,
+        "start": 22.501,
+        "end": 24.78,
         "words": [
           {
             "text": "where",
-            "start": 22.37,
-            "end": 23.26
+            "start": 22.501,
+            "end": 23.11
           },
           {
             "text": "shock",
-            "start": 23.26,
-            "end": 23.705
+            "start": 22.905,
+            "end": 23.555
           },
           {
             "text": "ink",
-            "start": 23.705,
-            "end": 24.15
+            "start": 23.479,
+            "end": 24.0
           },
           {
             "text": "is",
-            "start": 24.15,
-            "end": 24.42
+            "start": 24.044,
+            "end": 24.27
           },
           {
             "text": "warm",
-            "start": 24.42,
-            "end": 24.93
+            "start": 24.278,
+            "end": 24.78
           }
         ]
       },
       {
         "text": "Like people's blood running",
-        "start": 25.092,
-        "end": 27.746,
+        "start": 25.82,
+        "end": 28.15,
         "words": [
           {
             "text": "Like",
-            "start": 25.92,
-            "end": 26.28
+            "start": 25.82,
+            "end": 26.13
           },
           {
             "text": "people's",
-            "start": 26.34,
-            "end": 26.85
+            "start": 26.22,
+            "end": 26.7
           },
           {
             "text": "blood",
-            "start": 26.85,
-            "end": 27.149
+            "start": 26.871,
+            "end": 26.999
           },
           {
             "text": "running",
-            "start": 27.149,
-            "end": 27.746
+            "start": 27.474,
+            "end": 28.15
           }
         ]
       },
       {
         "text": "down where only bikes should run",
-        "start": 27.826,
-        "end": 31.98,
+        "start": 28.172,
+        "end": 31.38,
         "words": [
           {
             "text": "down",
-            "start": 27.826,
-            "end": 28.218
+            "start": 28.172,
+            "end": 28.572
           },
           {
             "text": "where",
-            "start": 28.218,
-            "end": 29.001
+            "start": 28.862,
+            "end": 29.262
           },
           {
             "text": "only",
-            "start": 29.001,
-            "end": 29.785
+            "start": 29.295,
+            "end": 29.635
           },
           {
             "text": "bikes",
-            "start": 29.785,
-            "end": 30.568
+            "start": 29.716,
+            "end": 30.418
           },
           {
             "text": "should",
-            "start": 30.568,
-            "end": 30.96
+            "start": 30.433,
+            "end": 30.81
           },
           {
             "text": "run",
-            "start": 30.96,
-            "end": 31.53
+            "start": 30.921,
+            "end": 31.38
           }
         ]
       }
@@ -264,124 +264,124 @@
     "lines": [
       {
         "text": "Looking at winged solutions",
-        "start": 32.0,
-        "end": 35.444,
+        "start": 32.723,
+        "end": 35.01,
         "words": [
           {
             "text": "Looking",
-            "start": 32.76,
-            "end": 33.227
+            "start": 32.723,
+            "end": 33.077
           },
           {
             "text": "at",
-            "start": 33.227,
-            "end": 33.39
+            "start": 33.099,
+            "end": 33.24
           },
           {
             "text": "winged",
-            "start": 33.39,
-            "end": 33.75
+            "start": 33.325,
+            "end": 33.6
           },
           {
             "text": "solutions",
-            "start": 33.75,
-            "end": 35.16
+            "start": 33.788,
+            "end": 35.01
           }
         ]
       },
       {
         "text": "Watching the model decay",
-        "start": 35.524,
-        "end": 37.924,
+        "start": 36.008,
+        "end": 37.774,
         "words": [
           {
             "text": "Watching",
-            "start": 35.97,
-            "end": 36.42
+            "start": 36.008,
+            "end": 36.27
           },
           {
             "text": "the",
-            "start": 36.42,
-            "end": 36.632
+            "start": 36.272,
+            "end": 36.482
           },
           {
             "text": "model",
-            "start": 36.632,
-            "end": 37.23
+            "start": 36.468,
+            "end": 37.08
           },
           {
             "text": "decay",
-            "start": 37.23,
-            "end": 37.924
+            "start": 37.011,
+            "end": 37.774
           }
         ]
       },
       {
         "text": "From \"The Brick\" to the rubble",
-        "start": 38.004,
-        "end": 41.985,
+        "start": 39.349,
+        "end": 41.835,
         "words": [
           {
             "text": "From",
-            "start": 39.24,
-            "end": 39.72
+            "start": 39.349,
+            "end": 39.57
           },
           {
             "text": "\"The",
-            "start": 39.72,
-            "end": 39.93
+            "start": 39.648,
+            "end": 39.78
           },
           {
             "text": "Brick\"",
-            "start": 39.93,
-            "end": 40.38
+            "start": 39.901,
+            "end": 40.23
           },
           {
             "text": "to",
-            "start": 40.38,
-            "end": 40.56
+            "start": 40.334,
+            "end": 40.41
           },
           {
             "text": "the",
-            "start": 40.56,
-            "end": 40.8
+            "start": 40.517,
+            "end": 40.65
           },
           {
             "text": "rubble",
-            "start": 40.8,
-            "end": 41.985
+            "start": 40.788,
+            "end": 41.835
           }
         ]
       },
       {
         "text": "Just improvising the ruins today",
-        "start": 42.0,
-        "end": 58.978,
+        "start": 42.166,
+        "end": 45.51,
         "words": [
           {
             "text": "Just",
-            "start": 42.0,
-            "end": 42.379
+            "start": 42.166,
+            "end": 42.229
           },
           {
             "text": "improvising",
-            "start": 42.379,
-            "end": 43.893
+            "start": 42.592,
+            "end": 43.743
           },
           {
             "text": "the",
-            "start": 43.893,
-            "end": 44.271
+            "start": 44.027,
+            "end": 44.121
           },
           {
             "text": "ruins",
-            "start": 44.271,
-            "end": 44.65
+            "start": 44.24,
+            "end": 44.5
           },
           {
             "text": "today",
-            "start": 44.65,
-            "end": 45.66
+            "start": 44.676,
+            "end": 45.51
           }
         ]
       }
@@ -392,213 +392,213 @@
     "lines": [
       {
         "text": "Winged solutions for a failing frame",
-        "start": 59.0,
-        "end": 61.995,
+        "start": 58.994,
+        "end": 61.845,
         "words": [
           {
             "text": "Winged",
-            "start": 61.11,
-            "end": 61.38
+            "start": 58.994,
+            "end": 59.394
           },
           {
             "text": "solutions",
-            "start": 61.38,
-            "end": 61.385
+            "start": 59.446,
+            "end": 59.65
           },
           {
             "text": "for",
-            "start": 61.385,
-            "end": 61.387
+            "start": 60.298,
+            "end": 60.698
           },
           {
             "text": "a",
-            "start": 61.387,
-            "end": 61.995
+            "start": 60.492,
+            "end": 60.892
           },
           {
             "text": "failing",
-            "start": 61.995,
-            "end": 62.095
+            "start": 60.796,
+            "end": 61.196
           },
           {
             "text": "frame",
-            "start": 62.095,
-            "end": 62.195
+            "start": 61.315,
+            "end": 61.845
           }
         ]
       },
       {
         "text": "The architect would die of shame",
-        "start": 62.0,
-        "end": 64.995,
+        "start": 62.227,
+        "end": 64.845,
         "words": [
           {
             "text": "The",
-            "start": 62.25,
-            "end": 62.49
+            "start": 62.227,
+            "end": 62.34
           },
           {
             "text": "architect",
-            "start": 62.49,
-            "end": 63.138
+            "start": 62.481,
+            "end": 62.988
           },
           {
             "text": "would",
-            "start": 63.138,
-            "end": 63.354
+            "start": 62.84,
+            "end": 63.204
           },
           {
             "text": "die",
-            "start": 63.354,
-            "end": 63.57
+            "start": 63.221,
+            "end": 63.42
           },
           {
             "text": "of",
-            "start": 63.57,
-            "end": 63.78
+            "start": 63.515,
+            "end": 63.63
           },
           {
             "text": "shame",
-            "start": 63.78,
-            "end": 64.995
+            "start": 63.887,
+            "end": 64.845
           }
         ]
       },
       {
         "text": "We have no place in the design",
-        "start": 65.0,
-        "end": 67.995,
+        "start": 65.212,
+        "end": 67.845,
         "words": [
           {
             "text": "We",
-            "start": 65.31,
-            "end": 65.61
+            "start": 65.212,
+            "end": 65.46
           },
           {
             "text": "have",
-            "start": 65.67,
-            "end": 65.97
+            "start": 65.645,
+            "end": 65.82
           },
           {
             "text": "no",
-            "start": 65.97,
-            "end": 66.27
+            "start": 65.989,
+            "end": 66.12
           },
           {
             "text": "place",
-            "start": 66.27,
-            "end": 66.87
+            "start": 66.342,
+            "end": 66.72
           },
           {
             "text": "in",
-            "start": 66.87,
-            "end": 67.17
+            "start": 66.745,
+            "end": 67.02
           },
           {
             "text": "the",
-            "start": 67.17,
-            "end": 67.56
+            "start": 67.116,
+            "end": 67.41
           },
           {
             "text": "design",
-            "start": 67.56,
-            "end": 67.995
+            "start": 67.496,
+            "end": 67.845
           }
         ]
       },
       {
         "text": "Just kicking stones against grey walls",
-        "start": 68.0,
-        "end": 72.765,
+        "start": 68.579,
+        "end": 72.615,
         "words": [
           {
             "text": "Just",
-            "start": 68.0,
-            "end": 68.04
+            "start": 68.579,
+            "end": 68.979
           },
           {
             "text": "kicking",
-            "start": 68.04,
-            "end": 68.52
+            "start": 68.794,
+            "end": 69.194
           },
           {
             "text": "stones",
-            "start": 69.569,
-            "end": 70.11
+            "start": 69.13,
+            "end": 69.96
           },
           {
             "text": "against",
-            "start": 70.348,
-            "end": 70.804
+            "start": 69.987,
+            "end": 70.654
           },
           {
             "text": "grey",
-            "start": 70.804,
-            "end": 71.785
+            "start": 70.385,
+            "end": 71.635
           },
           {
             "text": "walls",
-            "start": 71.785,
-            "end": 72.765
+            "start": 70.798,
+            "end": 72.615
           }
         ]
       },
       {
         "text": "We're just wasting time",
-        "start": 72.845,
-        "end": 75.361,
+        "start": 71.994,
+        "end": 74.43,
         "words": [
           {
             "text": "We're",
-            "start": 72.845,
-            "end": 72.862
+            "start": 71.994,
+            "end": 72.712
           },
           {
             "text": "just",
-            "start": 72.862,
-            "end": 72.87
+            "start": 72.292,
+            "end": 72.72
           },
           {
             "text": "wasting",
-            "start": 72.87,
-            "end": 73.68
+            "start": 72.842,
+            "end": 73.53
           },
           {
             "text": "time",
-            "start": 73.71,
-            "end": 74.58
+            "start": 73.213,
+            "end": 74.43
           }
         ]
       },
       {
         "text": "Kicking stones against grey walls...",
-        "start": 75.441,
-        "end": 78.983,
+        "start": 75.447,
+        "end": 78.66,
         "words": [
           {
             "text": "Kicking",
-            "start": 75.441,
-            "end": 75.569
+            "start": 75.447,
+            "end": 75.847
           },
           {
             "text": "stones",
-            "start": 75.569,
-            "end": 75.697
+            "start": 75.884,
+            "end": 76.284
           },
           {
             "text": "against",
-            "start": 75.697,
-            "end": 76.257
+            "start": 76.581,
+            "end": 76.981
           },
           {
             "text": "grey",
-            "start": 76.257,
-            "end": 77.76
+            "start": 76.888,
+            "end": 77.61
           },
           {
             "text": "walls...",
-            "start": 77.76,
-            "end": 78.81
+            "start": 77.369,
+            "end": 78.66
           }
         ]
       }
@@ -609,53 +609,53 @@
     "lines": [
       {
         "text": "\"Those who have power make choises that create poverty\"",
-        "start": 79.0,
-        "end": 84.4,
+        "start": 80.097,
+        "end": 84.25,
         "words": [
           {
             "text": "\"Those",
-            "start": 80.1,
-            "end": 80.61
+            "start": 80.097,
+            "end": 80.906
           },
           {
             "text": "who",
-            "start": 80.61,
-            "end": 80.73
+            "start": 80.452,
+            "end": 81.176
           },
           {
             "text": "have",
-            "start": 80.73,
-            "end": 81.06
+            "start": 80.799,
+            "end": 81.511
           },
           {
             "text": "power",
-            "start": 81.09,
-            "end": 81.72
+            "start": 81.155,
+            "end": 81.57
           },
           {
             "text": "make",
-            "start": 81.81,
-            "end": 82.14
+            "start": 81.76,
+            "end": 81.99
           },
           {
             "text": "choises",
-            "start": 82.14,
-            "end": 82.705
+            "start": 82.139,
+            "end": 82.555
           },
           {
             "text": "that",
-            "start": 82.705,
-            "end": 82.987
+            "start": 82.831,
+            "end": 82.881
           },
           {
             "text": "create",
-            "start": 82.987,
-            "end": 83.552
+            "start": 83.159,
+            "end": 83.402
           },
           {
             "text": "poverty\"",
-            "start": 83.552,
-            "end": 84.4
+            "start": 83.678,
+            "end": 84.25
           }
         ]
       }
@@ -666,213 +666,213 @@
     "lines": [
       {
         "text": "Winged solutions for a failing frame",
-        "start": 84.48,
-        "end": 88.985,
+        "start": 85.35,
+        "end": 88.039,
         "words": [
           {
             "text": "Winged",
-            "start": 84.48,
-            "end": 85.89
+            "start": 85.35,
+            "end": 85.75
           },
           {
             "text": "solutions",
-            "start": 85.89,
-            "end": 86.7
+            "start": 85.793,
+            "end": 86.193
           },
           {
             "text": "for",
-            "start": 86.7,
-            "end": 87.003
+            "start": 86.433,
+            "end": 86.833
           },
           {
             "text": "a",
-            "start": 87.003,
-            "end": 87.09
+            "start": 86.719,
+            "end": 87.119
           },
           {
             "text": "failing",
-            "start": 87.09,
-            "end": 88.037
+            "start": 87.183,
+            "end": 87.583
           },
           {
             "text": "frame",
-            "start": 88.037,
-            "end": 88.985
+            "start": 87.639,
+            "end": 88.039
           }
         ]
       },
       {
         "text": "The architect would die of shame",
-        "start": 89.0,
-        "end": 91.995,
+        "start": 88.556,
+        "end": 91.845,
         "words": [
           {
             "text": "The",
-            "start": 89.0,
-            "end": 89.157
+            "start": 88.556,
+            "end": 89.007
           },
           {
             "text": "architect",
-            "start": 89.157,
-            "end": 89.627
+            "start": 88.896,
+            "end": 89.477
           },
           {
             "text": "would",
-            "start": 89.627,
-            "end": 89.783
+            "start": 89.295,
+            "end": 89.633
           },
           {
             "text": "die",
-            "start": 89.783,
-            "end": 89.94
+            "start": 89.511,
+            "end": 89.79
           },
           {
             "text": "of",
-            "start": 89.94,
-            "end": 90.12
+            "start": 89.749,
+            "end": 89.97
           },
           {
             "text": "shame",
-            "start": 90.12,
-            "end": 91.995
+            "start": 90.181,
+            "end": 91.845
           }
         ]
       },
       {
         "text": "We have no place in the design",
-        "start": 92.0,
-        "end": 94.856,
+        "start": 91.538,
+        "end": 94.706,
         "words": [
           {
             "text": "We",
-            "start": 92.0,
-            "end": 92.04
+            "start": 91.538,
+            "end": 91.89
           },
           {
             "text": "have",
-            "start": 92.04,
-            "end": 92.34
+            "start": 91.948,
+            "end": 92.19
           },
           {
             "text": "no",
-            "start": 92.34,
-            "end": 92.64
+            "start": 92.297,
+            "end": 92.49
           },
           {
             "text": "place",
-            "start": 92.64,
-            "end": 93.24
+            "start": 92.664,
+            "end": 93.09
           },
           {
             "text": "in",
-            "start": 93.24,
-            "end": 93.54
+            "start": 93.005,
+            "end": 93.39
           },
           {
             "text": "the",
-            "start": 93.54,
-            "end": 93.93
+            "start": 93.414,
+            "end": 93.78
           },
           {
             "text": "design",
-            "start": 94.41,
-            "end": 94.856
+            "start": 93.787,
+            "end": 94.706
           }
         ]
       },
       {
         "text": "Just kicking stones against grey walls",
-        "start": 94.928,
-        "end": 97.991,
+        "start": 94.868,
+        "end": 97.841,
         "words": [
           {
             "text": "Just",
-            "start": 94.928,
-            "end": 95.266
+            "start": 94.868,
+            "end": 95.116
           },
           {
             "text": "kicking",
-            "start": 95.266,
-            "end": 95.941
+            "start": 95.192,
+            "end": 95.791
           },
           {
             "text": "stones",
-            "start": 95.941,
-            "end": 96.45
+            "start": 95.523,
+            "end": 96.3
           },
           {
             "text": "against",
-            "start": 96.69,
-            "end": 97.172
+            "start": 96.354,
+            "end": 97.022
           },
           {
             "text": "grey",
-            "start": 97.172,
-            "end": 97.582
+            "start": 96.761,
+            "end": 97.432
           },
           {
             "text": "walls",
-            "start": 97.582,
-            "end": 97.991
+            "start": 97.16,
+            "end": 97.841
           }
         ]
       },
       {
         "text": "We're just wasting time",
-        "start": 98.0,
-        "end": 101.514,
+        "start": 97.85,
+        "end": 100.8,
         "words": [
           {
             "text": "We're",
-            "start": 98.0,
-            "end": 98.827
+            "start": 97.85,
+            "end": 98.677
           },
           {
             "text": "just",
-            "start": 98.827,
-            "end": 99.24
+            "start": 98.677,
+            "end": 99.09
           },
           {
             "text": "wasting",
-            "start": 99.24,
-            "end": 100.02
+            "start": 99.09,
+            "end": 99.87
           },
           {
             "text": "time",
-            "start": 100.08,
-            "end": 100.95
+            "start": 99.93,
+            "end": 100.8
           }
         ]
       },
       {
         "text": "Kicking stones against grey walls...",
-        "start": 101.594,
-        "end": 111.978,
+        "start": 101.444,
+        "end": 105.03,
         "words": [
           {
             "text": "Kicking",
-            "start": 101.594,
-            "end": 102.535
+            "start": 101.444,
+            "end": 102.385
           },
           {
             "text": "stones",
-            "start": 102.535,
-            "end": 102.99
+            "start": 102.385,
+            "end": 102.84
           },
           {
             "text": "against",
-            "start": 102.99,
-            "end": 103.75
+            "start": 102.84,
+            "end": 103.6
           },
           {
             "text": "grey",
-            "start": 103.75,
-            "end": 104.13
+            "start": 103.6,
+            "end": 103.98
           },
           {
             "text": "walls...",
-            "start": 104.13,
-            "end": 105.18
+            "start": 103.98,
+            "end": 105.03
           }
         ]
       }
@@ -883,92 +883,92 @@
     "lines": [
       {
         "text": "We're just wasting time",
-        "start": 112.0,
-        "end": 115.328,
+        "start": 111.85,
+        "end": 114.54,
         "words": [
           {
             "text": "We're",
-            "start": 112.0,
-            "end": 112.5
+            "start": 111.85,
+            "end": 112.35
           },
           {
             "text": "just",
-            "start": 112.5,
-            "end": 113.13
+            "start": 112.35,
+            "end": 112.98
           },
           {
             "text": "wasting",
-            "start": 113.16,
-            "end": 113.94
+            "start": 113.01,
+            "end": 113.79
           },
           {
             "text": "time",
-            "start": 113.97,
-            "end": 114.69
+            "start": 113.82,
+            "end": 114.54
           }
         ]
       },
       {
         "text": "Kicking stones against grey walls...",
-        "start": 115.408,
-        "end": 118.77,
+        "start": 115.258,
+        "end": 118.62,
         "words": [
           {
             "text": "Kicking",
-            "start": 115.408,
-            "end": 118.65
+            "start": 115.258,
+            "end": 115.75
           },
           {
             "text": "stones",
-            "start": 118.65,
-            "end": 118.77
+            "start": 115.75,
+            "end": 116.25
           },
           {
             "text": "against",
-            "start": 118.77,
-            "end": 118.87
+            "start": 116.25,
+            "end": 116.95
           },
           {
             "text": "grey",
-            "start": 118.87,
-            "end": 118.97
+            "start": 116.95,
+            "end": 117.75
           },
           {
             "text": "walls...",
-            "start": 118.97,
-            "end": 119.07
+            "start": 117.75,
+            "end": 118.62
           }
         ]
       },
       {
         "text": "(Kicking stones against grey walls...)",
-        "start": 118.85,
-        "end": 121.985,
+        "start": 118.7,
+        "end": 120.18,
         "words": [
           {
             "text": "(Kicking",
-            "start": 118.85,
-            "end": 118.95
+            "start": 118.7,
+            "end": 118.8
           },
           {
             "text": "stones",
-            "start": 118.95,
-            "end": 119.286
+            "start": 118.8,
+            "end": 119.136
           },
           {
             "text": "against",
-            "start": 119.31,
-            "end": 119.55
+            "start": 119.16,
+            "end": 119.4
           },
           {
             "text": "grey",
-            "start": 119.55,
-            "end": 120.15
+            "start": 119.4,
+            "end": 120.0
           },
           {
             "text": "walls...)",
-            "start": 120.15,
-            "end": 120.33
+            "start": 120.0,
+            "end": 120.18
           }
         ]
       }
@@ -979,170 +979,170 @@
     "lines": [
       {
         "text": "The masterplan",
-        "start": 122.0,
-        "end": 123.148,
+        "start": 122.04,
+        "end": 122.67,
         "words": [
           {
             "text": "The",
-            "start": 122.19,
-            "end": 122.31
+            "start": 122.04,
+            "end": 122.16
           },
           {
             "text": "masterplan",
-            "start": 122.31,
-            "end": 122.82
+            "start": 122.16,
+            "end": 122.67
           }
         ]
       },
       {
         "text": "The mega-reform",
-        "start": 123.228,
-        "end": 124.632,
+        "start": 123.42,
+        "end": 124.482,
         "words": [
           {
             "text": "The",
-            "start": 123.57,
-            "end": 123.72
+            "start": 123.42,
+            "end": 123.57
           },
           {
             "text": "mega",
-            "start": 123.72,
-            "end": 124.08
+            "start": 123.57,
+            "end": 123.93
           },
           {
             "text": "reform",
-            "start": 124.08,
-            "end": 124.632
+            "start": 123.93,
+            "end": 124.482
           }
         ]
       },
       {
         "text": "The architect would die of shame",
-        "start": 124.712,
-        "end": 127.875,
+        "start": 124.92,
+        "end": 126.78,
         "words": [
           {
             "text": "The",
-            "start": 125.07,
-            "end": 125.25
+            "start": 124.92,
+            "end": 125.1
           },
           {
             "text": "architect",
-            "start": 125.25,
-            "end": 125.767
+            "start": 125.1,
+            "end": 125.617
           },
           {
             "text": "would",
-            "start": 125.767,
-            "end": 125.94
+            "start": 125.617,
+            "end": 125.79
           },
           {
             "text": "die",
-            "start": 125.94,
-            "end": 126.21
+            "start": 125.79,
+            "end": 126.06
           },
           {
             "text": "of",
-            "start": 126.21,
-            "end": 126.36
+            "start": 126.06,
+            "end": 126.21
           },
           {
             "text": "shame",
-            "start": 126.36,
-            "end": 126.93
+            "start": 126.21,
+            "end": 126.78
           }
         ]
       },
       {
         "text": "Just kicking stones",
-        "start": 127.885,
-        "end": 129.415,
+        "start": 127.735,
+        "end": 129.265,
         "words": [
           {
             "text": "Just",
-            "start": 127.885,
-            "end": 128.19
+            "start": 127.735,
+            "end": 128.04
           },
           {
             "text": "kicking",
-            "start": 128.19,
-            "end": 128.7
+            "start": 128.04,
+            "end": 128.55
           },
           {
             "text": "stones",
-            "start": 128.7,
-            "end": 129.415
+            "start": 128.55,
+            "end": 129.265
           }
         ]
       },
       {
         "text": "Just hitting rocks",
-        "start": 129.495,
-        "end": 130.816,
+        "start": 129.345,
+        "end": 130.666,
         "words": [
           {
             "text": "Just",
-            "start": 129.495,
-            "end": 129.825
+            "start": 129.345,
+            "end": 129.675
           },
           {
             "text": "hitting",
-            "start": 129.825,
-            "end": 130.486
+            "start": 129.675,
+            "end": 130.336
           },
           {
             "text": "rocks",
-            "start": 130.486,
-            "end": 130.816
+            "start": 130.336,
+            "end": 130.666
           }
         ]
       },
       {
         "text": "Against grey walls",
-        "start": 130.896,
-        "end": 132.264,
+        "start": 131.01,
+        "end": 132.114,
         "words": [
           {
             "text": "Against",
-            "start": 131.16,
-            "end": 131.25
+            "start": 131.01,
+            "end": 131.1
           },
           {
             "text": "grey",
-            "start": 131.25,
-            "end": 131.757
+            "start": 131.1,
+            "end": 131.607
           },
           {
             "text": "walls",
-            "start": 131.757,
-            "end": 132.264
+            "start": 131.607,
+            "end": 132.114
           }
         ]
       },
       {
         "text": "They will never stop",
-        "start": 132.333,
-        "end": 135.166,
+        "start": 132.51,
+        "end": 134.04,
         "words": [
           {
             "text": "They",
-            "start": 132.66,
-            "end": 132.81
+            "start": 132.51,
+            "end": 132.66
           },
           {
             "text": "will",
-            "start": 132.81,
-            "end": 133.11
+            "start": 132.66,
+            "end": 132.96
           },
           {
             "text": "never",
-            "start": 133.11,
-            "end": 133.65
+            "start": 132.96,
+            "end": 133.5
           },
           {
             "text": "stop",
-            "start": 133.65,
-            "end": 134.19
+            "start": 133.5,
+            "end": 134.04
           }
         ]
       }

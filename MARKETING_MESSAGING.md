@@ -27,7 +27,7 @@ Se necesita lenguaje que sea **honesto, técnico, pero accesible**.
 
 **Ejemplo de post**:
 ```
-"VOID CHILD. Nuevo proyecto musical.
+"MIRROR CRY. Nuevo proyecto musical.
 
 Cuatro canciones sobre mentiras:
 - Kicking Stones: mentira política
@@ -84,7 +84,7 @@ Code will be documented (GitHub, partially public for others to learn/remix).
 
 **Expansion**:
 ```
-Proyecto: VOID CHILD — DISONANCIAS
+Proyecto: MIRROR CRY — DISONANCIAS
 Concepto: El álbum como examen de mentiras y disonancias cognitivas.
 
 Estructura: Se lee como una sola canción (verso → bridge → verso → chorus).
@@ -117,7 +117,7 @@ lo sostienen.
 ### Para Periodistas/Prensa
 
 **Ángulo 1 - Técnica Honesta (Code-as-Composition)**:
-"VOID CHILD uses code as a compositional tool, not production shortcut. 
+"MIRROR CRY uses code as a compositional tool, not production shortcut. 
 Each backing track is written in custom Python (librosa, music21, NumPy), 
 not sampled or templated. This isn't 'AI-generated music' (no Jukebox, no MuseNet). 
 It's a composer using self-written software to explore specific sonic ideas. 
@@ -136,7 +136,7 @@ Not a political statement from one side. Just: where's the boundary between beli
 Genre shifts (hip-hop → ambient → tropipop → indie-folk) serve structural roles, not stylistic variety for its own sake."
 
 **Ángulo 4 - Vocal Delivery**:
-"VOID CHILD's vocals are deliberately declamatory (parlato, not sung). 
+"MIRROR CRY's vocals are deliberately declamatory (parlato, not sung). 
 Pitch analysis shows only 32% of vocal frames within ±20 cents of a defined pitch. 
 This isn't technical limitation; it's expressive choice. For an album about lies and self-awareness, 
 sung-to-perfection vocals would be ironic. The delivery is 'thinking aloud,' not 'performing.'"
@@ -190,7 +190,7 @@ R: "La documentación es abierta. El código exacto (parcialmente), disponible. 
 
 - "The album is structured like a song: verse (political lie) → bridge (personal lie) → verse (inherited lie) → chorus (collective admission)."
 
-- "VOID CHILD. Examines cognitive dissonance through code. The backing track isn't hiding; it's part of what makes it honest."
+- "MIRROR CRY. Examines cognitive dissonance through code. The backing track isn't hiding; it's part of what makes it honest."
 
 ---
 

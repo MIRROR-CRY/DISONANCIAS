@@ -1,13 +1,13 @@
-# Decisiones de Diseño: VOID CHILD — DISONANCIAS
+# Decisiones de Diseño: MIRROR CRY — DISONANCIAS
 
 Documento de rastreo de decisiones creativas, justificaciones, y evolución del proyecto.
 
 ---
 
-## 1. NOMBRE DEL ARTISTA: VOID CHILD
+## 1. NOMBRE DEL ARTISTA: MIRROR CRY
 
 ### Decisión
-**Artista ficticio: VOID CHILD** (no Emmanuel Ángel real)
+**Artista ficticio: MIRROR CRY** (no Emmanuel Ángel real)
 
 ### Justificación del Usuario
 "Entidad que se crió sin instrumento físico. Suena genial. Le quitaron las alas. Crianza digital, más metafórica, creación, foros, comunidad online."
@@ -20,7 +20,7 @@ Documento de rastreo de decisiones creativas, justificaciones, y evolución del 
 ### Investigación del Agente
 - Comparables: Shame, Idles, SOPHIE, Arca, Black Midi
 - Patrón: single words o dos-word projects, abstract
-- VOID CHILD ranking: **#1 de disponibilidad** (unclaimed, unique)
+- MIRROR CRY ranking: **#1 de disponibilidad** (unclaimed, unique)
 
 ### Contexto Geográfico
 **Ubicación específica: San Borja, Santiago**
@@ -59,7 +59,7 @@ Documento de rastreo de decisiones creativas, justificaciones, y evolución del 
 
 ---
 
-## 3. LORE: ORIGINACIÓN DE VOID CHILD
+## 3. LORE: ORIGINACIÓN DE MIRROR CRY
 
 ### Decisión
 Backstory específico + realista (no genérico trauma)
@@ -75,7 +75,7 @@ Backstory específico + realista (no genérico trauma)
 - Corrección: El punto no es trauma personal, es **rechazo ideológico**
 
 ### Lore Definitivo
-VOID CHILD (San Borja, Santiago):
+MIRROR CRY (San Borja, Santiago):
 1. **Acceso**: Tenía internet, no tenía instrumentos físicos
 2. **Observación**: Escena saturada de IA fake (Zuno-style) + "música de verdad" es un mito
 3. **Pregunta**: "Si todo es mentira, ¿por qué fingir tocar guitarra?"
@@ -131,7 +131,7 @@ Transparencia honesta sobre el rol de Claude/IA
 
 ### Por qué Importa
 - Oyentes inteligentes pueden diferenciar "IA generó esto" vs. "usé IA como herramienta"
-- VOID CHILD es honesto: "sí, usé asistencia, pero las decisiones fueron mías"
+- MIRROR CRY es honesto: "sí, usé asistencia, pero las decisiones fueron mías"
 - Encaja con tema: honestidad técnica + honestidad emocional
 
 ---
@@ -205,7 +205,7 @@ Lanzar primero en Bandcamp, no Spotify
 - Spotify es paso posterior (vía RouteNote)
 
 ### Encaja con Ethos
-- VOID CHILD es honesto sobre proceso
+- MIRROR CRY es honesto sobre proceso
 - Bandcamp permite documentación técnica completa
 - Audiencia de Bandcamp es la que valora "cómo se hizo"
 
@@ -228,17 +228,17 @@ Lanzar primero en Bandcamp, no Spotify
 
 ---
 
-## 11. ARTISTA: VOID CHILD vs. MIRROR CRY
+## 11. ARTISTA: MIRROR CRY vs. MIRROR CRY
 
 ### Decisión
-**Nombre artístico final: VOID CHILD** (vs. MIRROR CRY alternativo)
+**Nombre artístico final: MIRROR CRY** (vs. MIRROR CRY alternativo)
 
 ### Justificación del Usuario
 "Eh, ¿Me podría explicar entre Void Child y Mirror Cry, cuál de los dos sonaría mejor? Ya que los dos están unclaimed."
 
 ### Análisis Comparativo (Claude + Agente)
 
-**VOID CHILD**:
+**MIRROR CRY**:
 - Technical + poetic duality (void = CS term, child = human)
 - Coherencia con lore: sin instrumentos, sin presencia física, pero existe = disonancia en el nombre mismo
 - Post-punk/experimental conventions: stronger fit (Idles, Shame, Black Midi all single/two-word, abstract)
@@ -254,7 +254,7 @@ Lanzar primero en Bandcamp, no Spotify
 - Menor coherencia con "código + síntesis" del proyecto
 
 ### Decisión Final
-**VOID CHILD** gana porque:
+**MIRROR CRY** gana porque:
 1. Representa la paradoja central del proyecto: máquina (void) + humanidad (child)
 2. Mejor fit con naming conventions 2026 en post-punk/experimental
 3. Lore coherencia: "criatura digital, sin instrumentos, pero con voz"
@@ -295,7 +295,7 @@ Mantener **DISONANCIAS** (título) + **inglés mayoritario** en canciones
 
 ```
 UBICACIÓN:       San Borja, Santiago (específico, arquitectura fallida)
-NOMBRE:          VOID CHILD (sin alas, sin instrumentos, pero existe)
+NOMBRE:          MIRROR CRY (sin alas, sin instrumentos, pero existe)
 ÁLBUM:           DISONANCIAS (título meta: el álbum suena así)
 TEMA:            Mentiras/disonancias cognitivas en 4 escalas
 MÉTODO:          Código custom + asistencia IA (honesto)

@@ -2,7 +2,7 @@
 
 ## Documentos Creados (Septiembre 2026)
 
-Este conjunto de documentos define completamente cómo posicionar, hablar, y vender el álbum **DISONANCIAS** de cuatro canciones de **VOID CHILD** (personaje ficticio, San Borja, Santiago).
+Este conjunto de documentos define completamente cómo posicionar, hablar, y vender el álbum **DISONANCIAS** de cuatro canciones de **MIRROR CRY** (personaje ficticio, San Borja, Santiago).
 
 | Documento | Propósito | Audiencia |
 |-----------|-----------|-----------|
@@ -60,16 +60,16 @@ Este conjunto de documentos define completamente cómo posicionar, hablar, y ven
 
 ### vs. Artistas "AI-Generated"
 - **Ellos**: Usan herramientas comerciales (Jukebox, MuseNet, etc.); salida perfecta pero sin decisiones humanas
-- **VOID CHILD**: Escribió sus propias herramientas Python; usó Claude para asistencia, pero todas las decisiones son humanas. Suena más humano, aunque con producción generada.
+- **MIRROR CRY**: Escribió sus propias herramientas Python; usó Claude para asistencia, pero todas las decisiones son humanas. Suena más humano, aunque con producción generada.
 - **Diferenciador**: Honestidad sobre qué fue IA y qué fue decisión creativa
 
 ### vs. Indie minimalista típico
 - **Ellos**: Guitarra acústica, accesibilidad, armonía simple
-- **VOID CHILD**: Complejidad rítmica como prioridad; síntesis en lugar de guitarra acústica; nivel de producción considerable; exigente pero no pretencioso
+- **MIRROR CRY**: Complejidad rítmica como prioridad; síntesis en lugar de guitarra acústica; nivel de producción considerable; exigente pero no pretencioso
 
 ### vs. Álbumes conceptuales de crítica social genérica
 - **Ellos**: Tema uniforme (colonialismo, racismo), narrativa binaria (nosotros buenos/otros malos)
-- **VOID CHILD**: Examen de mentiras/disonancias cognitivas en cuatro escalas (política → personal → heredada → colectiva); todos estamos en la contradicción
+- **MIRROR CRY**: Examen de mentiras/disonancias cognitivas en cuatro escalas (política → personal → heredada → colectiva); todos estamos en la contradicción
 
 ---
 
@@ -110,7 +110,7 @@ Cada track tiene su propia carátula (incluyendo Kicking Stones):
 4. **Sin título**: Múltiples manos/pisadas/comunidad, luz cálida (ocre, marrón)
 
 **Coherencia visual**: 
-- Tipografía consistente: "VOID CHILD" en todas
+- Tipografía consistente: "MIRROR CRY" en todas
 - Números de track consistentes
 - Paleta madre (aunque cada una tenga su paleta local)
 - Estética: específica, observacional, no aspiracional

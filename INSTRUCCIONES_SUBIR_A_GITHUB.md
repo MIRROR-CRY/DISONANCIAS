@@ -4,7 +4,7 @@
 
 1. Ve a github.com/organizations/new
 2. Nombre: `Void Child`
-3. Descripción: "VOID CHILD — Composer from San Borja, Santiago"
+3. Descripción: "MIRROR CRY — Composer from San Borja, Santiago"
 4. Plan: Free
 5. Crear
 

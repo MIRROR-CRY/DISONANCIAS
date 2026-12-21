@@ -137,7 +137,7 @@ Este álbum **NO es "hecho por IA"**. Es **hecho por un compositor que usa códi
 
 La diferencia:
 - Un "artista de IA" sube un prompt a una herramienta comercial (Jukebox, MuseNet)
-- VOID CHILD escribió sus propias herramientas de síntesis, análisis vocal, generación de ritmo
+- MIRROR CRY escribió sus propias herramientas de síntesis, análisis vocal, generación de ritmo
 - La herramienta no tomó decisiones creativas; el compositor usó la herramienta para explorar decisiones que ya tenía en mente
 - Claude se usó para asistencia (refactorización de código, mejora de letras), pero NO para generación
 

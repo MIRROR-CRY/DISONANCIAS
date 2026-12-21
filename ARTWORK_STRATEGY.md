@@ -38,7 +38,7 @@ Comunica:
 
 ### Especificaciones
 - **Formato**: 3000×3000 px
-- **Texto**: Nombre artístico "VOID CHILD" (pequeño, esquina) + título del álbum "DISONANCIAS"
+- **Texto**: Nombre artístico "MIRROR CRY" (pequeño, esquina) + título del álbum "DISONANCIAS"
 - **Esta es la carátula del ÁLBUM. No aparecerá como carátula individual de "Kicking Stones".**
 
 ---
@@ -108,7 +108,7 @@ Cada track obtiene su propia artwork cuando se publiquen como singles o en playl
 
 Aunque cada canción tenga su propia carátula, el álbum tiene que sentirse como un set:
 
-1. **Tipografía consistente**: El nombre "VOID CHILD" y números de tracks (1/2/3/4) usan la misma familia tipográfica en todas
+1. **Tipografía consistente**: El nombre "MIRROR CRY" y números de tracks (1/2/3/4) usan la misma familia tipográfica en todas
 2. **Elemento de conexión**: Quizás una línea, un patrón, un código QR que aparece en las cuatro imágenes en ubicaciones similares (top-right, bottom-left, etc.)
 3. **Paleta madre**: Aunque cada canción tiene su propia paleta, todas "hablan el mismo lenguaje visual"
 

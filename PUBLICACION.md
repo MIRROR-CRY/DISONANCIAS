@@ -36,15 +36,17 @@ Dos separaciones que importan:
 | Plan | Costo | Se queda | Queda para el autor |
 |---|---|---|---|
 | Free | $0 | 15% | 85% |
-| Premium | $9.99 single / $19.99 álbum, pago único | 0% | 100% |
+| Premium | $10 single / $20 EP / $30 álbum / $45 ext. álbum, **más $9.99 anual** | 0% | 100% |
+
+**Corrección (2026-09-24, verificado directo en el flujo de publicación):** Premium
+NO es pago único como se pensaba antes. Sí tiene una cuota **anual recurrente de
+$9.99** además del pago inicial. Eso reduce bastante la ventaja frente a
+DistroKid/TuneCore, que también cobran anual. Con esto, partir en Free tiene
+más sentido todavía: sin datos reales de cuántos streams genera el catálogo,
+no vale la pena comprometerse a un pago recurrente.
 
 Subidas ilimitadas en el plan gratuito, y se puede cambiar de Free a
-Premium después sin bajar la canción. Eso hace razonable partir en Free y
-pasar a Premium solo si alguna canción genera lo suficiente para que el
-15% pese más que los $19.99.
-
-Comparación: DistroKid y TuneCore cobran suscripción **anual**; si se deja
-de pagar, la música se cae de las plataformas. RouteNote no.
+Premium después sin bajar la canción.
 
 **Indify no es un distribuidor.** Es un marketplace donde sellos e
 inversores ofrecen financiamiento a artistas independientes. Otra cosa.
@@ -152,6 +154,10 @@ año en curso al asociarse.
 
 ### Después (cuando estén las voces grabadas y las canciones terminadas)
 3. **RouteNote**, las cuatro canciones juntas como álbum, no de a una.
+
+**Cuenta RouteNote creada** (2026-09-24): User ID 5771376, artist name "MIRROR CRY", 
+website vinculado a `mirrorcry.bandcamp.com`. Lista para usar, pero sin subir nada 
+todavía: faltan Rescue Us, Medio Limón y Sin Título por terminar.
 
 ---
 
