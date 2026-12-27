@@ -92,11 +92,14 @@ outro, and fades in over the first 2 s of the music.
 
 - Each hit is a real recorded sleigh bell, not a synthesized one: note 83
   (Jingle Bell) of the FluidR3_GM soundfont (MIT license), stored in
-  `cascabel.wav` next to the script. It is pitched 4 semitones down and
-  low-passed at 6 kHz, so it keeps some brightness without being shrill.
-- Each hit is a small shake: five copies of the bell within 0.14 s, slightly
-  detuned (up to about 2 semitones) and softer each time, so it sounds like
-  several little bells jingling together.
+  `cascabel.wav` next to the script. It is pitched 2 semitones down and
+  low-passed at 7.5 kHz, so it stays bright without being shrill.
+- Each hit is humanized like a bell shaken by hand: a shake of seven little
+  bells plus a softer bounce of four about 0.11 to 0.14 s later. Every bell
+  starts at a random moment within 55 ms, with its own slight detune, level
+  and stereo position, so no two hits sound the same.
+- Each hit also lands up to 12 ms early or late, so it is never exactly
+  on the grid.
 - Its peak sits about 29.5 dB under the RMS of the base, so it stays in the
   background.
 
