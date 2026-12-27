@@ -60,10 +60,13 @@ all in the bridge) sounded much louder than everything else, so it did not
 blend with the rest. `base_gradual.py` fixes the mix without touching the
 music: same notes, same arrangement, same sections.
 
-- Section gains change through a smoothed envelope (1.5 s Hann window) instead
-  of jumping at each boundary. The envelope is min-filtered before smoothing,
-  so a ramp never pushes a section above its own level (the first version had
-  level spikes at some boundaries because of this).
+- Section gains change with a short 60 ms crossfade right at each boundary.
+  Earlier versions used long ramps, which caused level spikes and then sudden
+  drops (for example near 0:51).
+- Chords and bass (2 s notes) get a short attack and release, so there are no
+  gaps between them.
+- A gentle leveler (0.3 s window, at most +7 dB / -4 dB) fills dips and holds
+  back spikes.
 - The bridge sits about 2 dB under the median level, and the Dame Luz layer is
   capped about 3 dB under the rest there; in the choruses it plays at 60 %,
   since it also jumped out there.
