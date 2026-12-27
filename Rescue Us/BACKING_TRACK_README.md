@@ -92,9 +92,12 @@ outro, and fades in over the first 2 s of the music.
 
 - Each hit is a real recorded sleigh bell, not a synthesized one: note 83
   (Jingle Bell) of the FluidR3_GM soundfont (MIT license), stored in
-  `cascabel.wav` next to the script. It is pitched 6 semitones down and
-  low-passed at 4.5 kHz so it is less shrill.
-- Its peak sits about 32 dB under the RMS of the base, so it stays in the
+  `cascabel.wav` next to the script. It is pitched 4 semitones down and
+  low-passed at 6 kHz, so it keeps some brightness without being shrill.
+- Each hit is a small shake: five copies of the bell within 0.14 s, slightly
+  detuned (up to about 2 semitones) and softer each time, so it sounds like
+  several little bells jingling together.
+- Its peak sits about 29.5 dB under the RMS of the base, so it stays in the
   background.
 
 Run it once, right after `base_gradual.py`. Without arguments it reads

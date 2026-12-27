@@ -12,7 +12,7 @@ from scipy.signal import butter, sosfilt
 
 SIREN = 5.0      # segundos de ambulancia al inicio y al final
 STEP = 1.0       # el pulso real de la base: notas cada 0,5 s, acordes cada 2 s
-LEVEL_DB = -32   # pico de cada golpe respecto del RMS de la base
+LEVEL_DB = -29.5   # pico de cada golpe respecto del RMS de la base
 
 AUDIO = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'audio')
 src = sys.argv[1] if len(sys.argv) > 1 else os.path.join(AUDIO, 'backing_track_with_intro.wav')
@@ -27,11 +27,21 @@ rng = np.random.default_rng(7)
 # cascabel grabado: nota 83 (Jingle Bell) del soundfont FluidR3_GM (licencia MIT), en cascabel.wav
 sr, hit = wavfile.read(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cascabel.wav'))
 hit = hit.astype(float) / 32768
-PITCH = 2 ** (-6 / 12)                       # 6 semitonos más grave
+PITCH = 2 ** (-4 / 12)                       # 4 semitonos más grave
 pos = np.arange(0, len(hit) - 1, PITCH * sr / r)
 hit = np.stack([np.interp(pos, np.arange(len(hit)), hit[:, c]) for c in (0, 1)], 1)
-hit = sosfilt(butter(3, 4500, fs=r, output='sos'), hit, axis=0)
+hit = sosfilt(butter(3, 6000, fs=r, output='sos'), hit, axis=0)
 hit /= np.abs(hit).max()
+# más "cascabeleo": una sacudida son varias campanitas casi juntas y apenas desafinadas
+def variant(semi):
+    p = np.arange(0, len(hit) - 1, 2 ** (semi / 12))
+    return np.stack([np.interp(p, np.arange(len(hit)), hit[:, c]) for c in (0, 1)], 1)
+shake = np.zeros((len(hit) + int(0.2 * r), 2))
+for delay, semi, gain in [(0.0, 0, 1.0), (0.028, 1.2, 0.7), (0.061, -0.7, 0.8), (0.097, 1.9, 0.5), (0.14, 0.4, 0.35)]:
+    v = variant(semi)
+    d = int(delay * r)
+    shake[d:d + len(v)] += gain * v[:len(shake) - d]
+hit = shake / np.abs(shake).max()
 n = len(hit)
 shaker = np.zeros_like(core)
 for i in range(int(len(core) / r / STEP)):
