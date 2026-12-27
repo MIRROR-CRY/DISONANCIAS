@@ -51,6 +51,7 @@ python3 add_bass_arpeggio.py        # mixes the real acoustic bass on top
 python3 add_strings.py              # mixes the real cello into the bridge
 python3 normalize_loudness.py       # equalizes loudness across sections
 python3 base_gradual.py             # gradual mix pass (see below), replaces both base files
+python3 add_shaker.py               # soft constant shaker (see below), replaces both base files
 ```
 
 ## Gradual Mix Pass (how the sounds sit together)
@@ -80,6 +81,23 @@ It reads `audio/backing_track_base.wav` and replaces both
 `audio/backing_track_with_intro.wav` (130 s with sirens). Run it once, right
 after `normalize_loudness.py`: running it twice would apply the pass twice.
 The previous versions of both files are in the git history.
+
+## Soft Shaker (constant percussion)
+
+`add_shaker.py` adds very soft, constant shaker/sleigh-bell hits ("chi chi chi
+chi") on eighth notes at 100 BPM, as light percussion over the whole 120 s
+core. It stays out of the ambulance siren intro and outro and fades in over
+the first 2 s of the music.
+
+- Each hit is band-passed noise (5 to 11 kHz) with a quick attack and decay,
+  alternating strong and weak hits (accents of 1.0 and 0.65) with a little
+  random variation so it does not sound mechanical.
+- Its level follows the RMS of the base, so it stays in the background.
+
+Run it once, right after `base_gradual.py`. Without arguments it reads
+`audio/backing_track_with_intro.wav` and replaces both
+`audio/backing_track_with_intro.wav` and `audio/backing_track_base.wav`;
+running it twice would add the shaker twice.
 
 ## Song Structure (v2 — section-based)
 
