@@ -49,8 +49,31 @@ Full re-run order if regenerating from scratch:
 python3 generate_backing_track.py   # synth layers (melody, chords, pads, Dame Luz)
 python3 add_bass_arpeggio.py        # mixes the real acoustic bass on top
 python3 add_strings.py              # mixes the real cello into the bridge
-python3 normalize_loudness.py       # MUST run last - equalizes loudness across sections
+python3 normalize_loudness.py       # equalizes loudness across sections
+python3 base_gradual.py             # gradual mix pass (see below), replaces both base files
 ```
+
+## Gradual Mix Pass (how the sounds sit together)
+
+After `normalize_loudness.py`, one synthesized layer (the Dame Luz hit, above
+all in the bridge) sounded much louder than everything else, so it did not
+blend with the rest. `base_gradual.py` fixes the mix without touching the
+music: same notes, same arrangement, same sections.
+
+- Section gains change through a smoothed envelope (1.5 s Hann window) instead
+  of jumping at each boundary.
+- The bridge sits about 2 dB under the median level, and the Dame Luz layer is
+  capped close to the level of the rest.
+- Dame Luz goes through a 3 kHz low-pass so it is less harsh.
+- One shared stereo reverb glues all the layers together (the file is now stereo).
+- The ambulance siren intro/outro (`audio/ambulance_intro.wav`,
+  `audio/ambulance_outro.wav`) is added back around the 120 s core.
+
+It reads `audio/backing_track_base.wav` and replaces both
+`audio/backing_track_base.wav` (120 s core) and
+`audio/backing_track_with_intro.wav` (130 s with sirens). Run it once, right
+after `normalize_loudness.py`: running it twice would apply the pass twice.
+The previous versions of both files are in the git history.
 
 ## Song Structure (v2 — section-based)
 
