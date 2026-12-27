@@ -12,7 +12,7 @@ from scipy.signal import butter, sosfilt
 
 SIREN = 5.0      # segundos de ambulancia al inicio y al final
 STEP = 1.0       # el pulso real de la base: notas cada 0,5 s, acordes cada 2 s
-LEVEL_DB = -24   # pico de cada golpe respecto del RMS de la base
+LEVEL_DB = -32   # pico de cada golpe respecto del RMS de la base
 
 AUDIO = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'audio')
 src = sys.argv[1] if len(sys.argv) > 1 else os.path.join(AUDIO, 'backing_track_with_intro.wav')
@@ -24,24 +24,20 @@ if x.ndim == 1:
 core = x[int(SIREN * r):len(x) - int(SIREN * r)]
 rms = np.sqrt(np.mean(core ** 2))
 rng = np.random.default_rng(7)
-n = int(0.35 * r)
-t = np.arange(n) / r
-PARTIALS = [(2637, 1.0), (3322, 0.8), (3951, 0.7), (5274, 0.45), (6645, 0.3)]  # timbre metálico
-def bell():
-    out = np.zeros((n, 2))
-    for ch in range(2):
-        for k in range(3):  # tres bolitas que suenan casi juntas
-            d = int((k * 0.012 + rng.uniform(0, 0.004)) * r)
-            tone = sum(g * np.sin(2 * np.pi * f * rng.uniform(0.985, 1.015) * t + rng.uniform(0, 6.3))
-                       for f, g in PARTIALS)
-            env = np.minimum(t / 0.003, 1) * np.exp(-t / 0.07)
-            out[d:, ch] += (tone * env)[:n - d] * (1 - 0.2 * k)
-    return out / np.abs(out).max()
+# cascabel grabado: nota 83 (Jingle Bell) del soundfont FluidR3_GM (licencia MIT), en cascabel.wav
+sr, hit = wavfile.read(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cascabel.wav'))
+hit = hit.astype(float) / 32768
+PITCH = 2 ** (-6 / 12)                       # 6 semitonos más grave
+pos = np.arange(0, len(hit) - 1, PITCH * sr / r)
+hit = np.stack([np.interp(pos, np.arange(len(hit)), hit[:, c]) for c in (0, 1)], 1)
+hit = sosfilt(butter(3, 4500, fs=r, output='sos'), hit, axis=0)
+hit /= np.abs(hit).max()
+n = len(hit)
 shaker = np.zeros_like(core)
 for i in range(int(len(core) / r / STEP)):
     a = int(i * STEP * r)
     e = min(a + n, len(core))
-    shaker[a:e] += bell()[:e - a] * rng.uniform(0.9, 1.1)
+    shaker[a:e] += hit[:e - a] * rng.uniform(0.9, 1.1)
 fade = int(2 * r)
 ramp = np.ones(len(core))
 ramp[:fade] = np.linspace(0, 1, fade)

@@ -90,10 +90,11 @@ notes every 0.5 s, chords every 2 s), so it never runs at double tempo. It
 covers the whole 120 s core, stays out of the ambulance siren intro and
 outro, and fades in over the first 2 s of the music.
 
-- Each hit is three small bells sounding almost together, built from high
-  metallic partials (about 2.6 to 6.6 kHz) with a fast attack and a short
-  ring, so the pitch is bright like a traditional sleigh bell.
-- Its peak sits about 24 dB under the RMS of the base, so it stays in the
+- Each hit is a real recorded sleigh bell, not a synthesized one: note 83
+  (Jingle Bell) of the FluidR3_GM soundfont (MIT license), stored in
+  `cascabel.wav` next to the script. It is pitched 6 semitones down and
+  low-passed at 4.5 kHz so it is less shrill.
+- Its peak sits about 32 dB under the RMS of the base, so it stays in the
   background.
 
 Run it once, right after `base_gradual.py`. Without arguments it reads
