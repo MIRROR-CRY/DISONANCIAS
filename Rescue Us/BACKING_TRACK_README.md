@@ -82,17 +82,19 @@ It reads `audio/backing_track_base.wav` and replaces both
 after `normalize_loudness.py`: running it twice would apply the pass twice.
 The previous versions of both files are in the git history.
 
-## Soft Shaker (constant percussion)
+## Soft Sleigh Bell (constant percussion)
 
-`add_shaker.py` adds very soft, constant shaker/sleigh-bell hits ("chi chi chi
-chi") on eighth notes at 100 BPM, as light percussion over the whole 120 s
-core. It stays out of the ambulance siren intro and outro and fades in over
-the first 2 s of the music.
+`add_shaker.py` adds a very soft, traditional sleigh bell, one hit per
+second (60 per minute), which follows the real pulse of the base (melody
+notes every 0.5 s, chords every 2 s), so it never runs at double tempo. It
+covers the whole 120 s core, stays out of the ambulance siren intro and
+outro, and fades in over the first 2 s of the music.
 
-- Each hit is band-passed noise (5 to 11 kHz) with a quick attack and decay,
-  alternating strong and weak hits (accents of 1.0 and 0.65) with a little
-  random variation so it does not sound mechanical.
-- Its level follows the RMS of the base, so it stays in the background.
+- Each hit is three small bells sounding almost together, built from high
+  metallic partials (about 2.6 to 6.6 kHz) with a fast attack and a short
+  ring, so the pitch is bright like a traditional sleigh bell.
+- Its peak sits about 24 dB under the RMS of the base, so it stays in the
+  background.
 
 Run it once, right after `base_gradual.py`. Without arguments it reads
 `audio/backing_track_with_intro.wav` and replaces both
