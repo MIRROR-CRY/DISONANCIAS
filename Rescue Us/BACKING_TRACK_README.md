@@ -82,6 +82,18 @@ It reads `audio/backing_track_base.wav` and replaces both
 after `normalize_loudness.py`: running it twice would apply the pass twice.
 The previous versions of both files are in the git history.
 
+## Two Versions: With and Without the Sleigh Bell
+
+Both versions of the base sit side by side in `audio/`, until one is chosen:
+
+| Version | 130 s with sirens | 120 s core |
+|---|---|---|
+| With sleigh bell (latest, humanized) | `backing_track_with_intro.wav` | `backing_track_base.wav` |
+| Without sleigh bell (gradual mix only) | `backing_track_with_intro_sin_cascabel.wav` | `backing_track_base_sin_cascabel.wav` |
+
+The version without the bell is the output of `base_gradual.py` before
+`add_shaker.py` runs, so it can be rebuilt by skipping that last step.
+
 ## Soft Sleigh Bell (constant percussion)
 
 `add_shaker.py` adds a very soft, traditional sleigh bell, one hit per
