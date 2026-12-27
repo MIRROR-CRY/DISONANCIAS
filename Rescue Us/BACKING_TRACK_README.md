@@ -61,9 +61,12 @@ blend with the rest. `base_gradual.py` fixes the mix without touching the
 music: same notes, same arrangement, same sections.
 
 - Section gains change through a smoothed envelope (1.5 s Hann window) instead
-  of jumping at each boundary.
+  of jumping at each boundary. The envelope is min-filtered before smoothing,
+  so a ramp never pushes a section above its own level (the first version had
+  level spikes at some boundaries because of this).
 - The bridge sits about 2 dB under the median level, and the Dame Luz layer is
-  capped close to the level of the rest.
+  capped about 3 dB under the rest there; in the choruses it plays at 60 %,
+  since it also jumped out there.
 - Dame Luz goes through a 3 kHz low-pass so it is less harsh.
 - One shared stereo reverb glues all the layers together (the file is now stereo).
 - The ambulance siren intro/outro (`audio/ambulance_intro.wav`,

@@ -7,9 +7,11 @@ synth "Dame Luz" layer jump out much louder than the rest, above all in the
 bridge. This pass keeps the same notes and arrangement and only changes how
 the sounds sit together:
 
-- section gains follow a smoothed envelope (1.5 s Hann) instead of steps,
-- the bridge is set about 2 dB under the median and the Dame Luz layer is
-  capped near the level of the rest,
+- section gains follow a smoothed envelope (1.5 s Hann) instead of steps; the
+  envelope is min-filtered first, so a ramp never pushes the louder of two
+  neighbouring sections up (that caused level spikes at some boundaries),
+- the bridge is set about 2 dB under the median, the Dame Luz layer there is
+  capped about 3 dB under the rest, and in the choruses it is set to 60 %,
 - Dame Luz is low-passed at 3 kHz so it is less harsh,
 - one shared stereo reverb glues all layers together,
 - the ambulance siren intro and outro (audio/ambulance_*.wav) are added back.
@@ -27,6 +29,7 @@ ROOT=sys.argv[1] if len(sys.argv)>1 else os.path.dirname(os.path.abspath(__file_
 sys.path.append(ROOT)
 from scipy.io import wavfile
 from scipy.signal import fftconvolve,butter,sosfilt
+from scipy.ndimage import minimum_filter1d
 import generate_backing_track as g
 A=os.path.join(ROOT,'audio')+'/'
 r=g.SAMPLE_RATE
@@ -63,13 +66,16 @@ for (a,b,kd),gn in zip(bounds,gains):
         gn=target/rms(full[a:b]-dl[a:b])*10**(-2/20)
         gn=min(gn,gains.max())
         hit=np.abs(dl[a:b])>1e-4
-        dlg[a:b]=min(1,(target*10**(1/20))/(rms(dl[a:b][hit])*gn))
+        dlg[a:b]=min(1,(target*10**(-3/20))/(rms(dl[a:b][hit])*gn))
         print('bridge gain',gn,'dame luz scale',dlg[a])
     genv[a:b]=gn
 win=np.hanning(int(1.5*r));win/=win.sum()
 pad=len(win)
 smooth=lambda e:fftconvolve(np.pad(e,pad,mode='edge'),win,'same')[pad:-pad]
-genv=smooth(genv)
+genv=smooth(minimum_filter1d(genv,len(win)+2,mode="nearest"))  # the ramp never raises the neighbouring section
+
+for (a,b,kd) in bounds:
+    if kd in('chorus','chorus_final'): dlg[a:b]=0.6  # Dame Luz also jumped out in the choruses
 soft=sosfilt(butter(2,3000,fs=r,output='sos'),dl)
 mix=(rest+bass+cello+soft*dlg)*genv
 rng=np.random.default_rng(3);tt=np.arange(int(1.4*r))/r
